@@ -4,3 +4,4 @@ data/*
 outputs/*
 configs/test/*
 mlruns
+src/config.json
