@@ -3,10 +3,12 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - pytho
+  - python=3.11
   - matplotlib
   - tqdm
   - pip
+  - huggingface_hub
+  - datasets
   - pip:
     - mlflow
     - torch
